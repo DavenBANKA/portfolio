@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Make sure to build this file with Tailwind using PostCSS or the Tailwind CLI */
